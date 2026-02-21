@@ -32,6 +32,6 @@ public class DragAndDropSlider extends BasePage{
     }
 
     public String getSliderOutput(){
-        return  "95";
+        return  sliderOutput.getText();
     }
 }
