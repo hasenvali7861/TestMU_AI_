@@ -1,0 +1,20 @@
+19:59:35.050 [TestNG-tests-1] INFO  TestPackage.Test_Scenario_1 - **** Starting Scenario_1 TestCase ****
+19:59:35.100 [TestNG-tests-1] INFO  TestPackage.Test_Scenario_1 - Clicked on Sample Demo Form...
+19:59:37.251 [TestNG-tests-1] INFO  TestPackage.Test_Scenario_1 - Validating url that contains simple-form-demo text...
+19:59:37.255 [TestNG-tests-1] INFO  TestPackage.Test_Scenario_1 - Entering text in the fiels as Welcome to TestMu AI  ...
+19:59:38.951 [TestNG-tests-2] INFO  TestPackage.Test_Scenario_1 - **** Starting Scenario_1 TestCase ****
+19:59:38.952 [TestNG-tests-2] INFO  TestPackage.Test_Scenario_1 - Clicked on Sample Demo Form...
+19:59:40.594 [TestNG-tests-1] INFO  TestPackage.Test_Scenario_1 - **** Finished Scenario_1 TestCase ****
+19:59:41.304 [TestNG-tests-2] INFO  TestPackage.Test_Scenario_1 - Validating url that contains simple-form-demo text...
+19:59:41.304 [TestNG-tests-2] INFO  TestPackage.Test_Scenario_1 - Entering text in the fiels as Welcome to TestMu AI  ...
+19:59:46.747 [TestNG-tests-2] INFO  TestPackage.Test_Scenario_1 - **** Finished Scenario_1 TestCase ****
+19:59:51.429 [TestNG-tests-1] INFO  TestPackage.Test_Scenario_2 - **** Starting Scenario_2 TestCase ****
+19:59:55.786 [TestNG-tests-1] INFO  TestPackage.Test_Scenario_2 - **** Finished Scenario_2 TestCase ****
+20:00:03.632 [TestNG-tests-2] INFO  TestPackage.Test_Scenario_2 - **** Starting Scenario_2 TestCase ****
+20:00:09.805 [TestNG-tests-2] INFO  TestPackage.Test_Scenario_2 - **** Finished Scenario_2 TestCase ****
+20:00:28.311 [TestNG-tests-2] INFO  TestPackage.Test_Scenario_3 - **** Starting Scenario_3 TestCase ****
+20:00:32.255 [TestNG-tests-2] INFO  TestPackage.Test_Scenario_3 - Entering details in the specified fields
+20:00:52.492 [TestNG-tests-2] INFO  TestPackage.Test_Scenario_3 - **** Finished Scenario_3 TestCase ****
+20:01:14.831 [TestNG-tests-1] INFO  TestPackage.Test_Scenario_3 - **** Starting Scenario_3 TestCase ****
+20:01:18.279 [TestNG-tests-1] INFO  TestPackage.Test_Scenario_3 - Entering details in the specified fields
+20:01:27.334 [TestNG-tests-1] INFO  TestPackage.Test_Scenario_3 - **** Finished Scenario_3 TestCase ****

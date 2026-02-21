@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<!-- For parallel testing we need to provide the attribute as parallel="tests"-->
+<suite thread-count="2" name="TestMU_AI" parallel="tests">
+    <test name="TestCases_Chrome_Windows">
+        <parameter name="OS" value="Windows"/>
+        <parameter name="Browser" value="Chrome"/>
+        <classes>
+            <class name="TestPackage.Test_Scenario_1"/>
+            <class name="TestPackage.Test_Scenario_2"/>
+            <class name="TestPackage.Test_Scenario_3"/>
+        </classes>
+    </test>
+    <test name="TestCases_Safari_Mac">
+        <parameter name="OS" value="Mac"/>
+        <parameter name="Browser" value="safari"/>
+        <classes>
+            <class name="TestPackage.Test_Scenario_1"/>
+            <class name="TestPackage.Test_Scenario_2"/>
+            <class name="TestPackage.Test_Scenario_3"/>
+        </classes>
+    </test>
+</suite>
